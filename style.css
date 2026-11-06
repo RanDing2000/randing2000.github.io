@@ -786,6 +786,15 @@ img {
   margin-top: 0.55rem;
 }
 
+.site-footer {
+  margin-top: 42px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.84rem;
+  text-align: center;
+}
+
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -982,7 +991,7 @@ img {
   }
 
   .site-nav a {
-    font-size: 0.86rem;
+    font-size: 0.82rem;
   }
 
   .theme-toggle {
